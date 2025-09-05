@@ -1,0 +1,1 @@
+Về Kafka Group ID, nếu khác group Id thì dù chung 1 key của MessageParttern , nó vẫn kích hoạt
